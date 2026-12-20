@@ -1,0 +1,28 @@
+group,family,virus,G,mu,reference
+dsDNA,adeno,human_adenovirus_5,35.9,1.31E-07,Risso-Ballester et al. 2016
+dsDNA,herpes,herpes_simplex_virus,152.26,5.90E-08,"Lu et al. 2002, Drake and Hwang 2005"
+dsDNA,herpes,human_CMV,235,2.00E-07,Renzette et al. 2015
+dsDNA,myo,bacteriophage_T2,169,9.80E-08,"Drake 1991, Luria 1951"
+dsDNA,sipho,bacteriophage_lambda,48.5,5.40E-07,"Drake 1991, Dove 1968"
+dsRNA,cysto,bacteriophage_phi6,13.4,1.60E-06,Chao et al. 2002
+retro,hepadna,avian_hepatitis_B_virus,3.03,2.00E-05,Pult et al. 2001
+retro,retro,spleen_necrosis_virus,7.8,3.70E-05,"Pathak and Etmin 1990, Dougherty and Temin 1988"
+retro,retro,murine_leukemia_virus,8.33,3.00E-05,"Varela-Echavarria et al. 1992, Monk et al. 1992, Parthasarathi et al. 1995, Drake et al. 1998"
+retro,retro,bovine_leukemia_virus,8.42,1.70E-05,Mansky and Temin 1994
+retro,retro,human_Tcell_leukemia_virus,8.5,1.60E-05,Mansky 2000
+retro,retro,HIV-1,9.75,6.30E-05,"Mansky et al. 2000, Mansky and Temin 1995, Mansky and Bernard 2000, Gao et al. 2004, Huang and Wooley 2005, Abram et al. 2010"
+retro,retro,foamy_virus,13.2,2.10E-05,Gartner et al. 2009
+retro,retro,rous_sarcoma_virus,9.4,1.40E-04,Leider et al. 1988
+ss_neg_RNA,orthomyxo,influenza_A_virus,13.6,2.50E-05,"Parvin et al. 1986, Nobusawa and Sato 2006, Stech et al. 1999, Wong et al. 2011"
+ss_neg_RNA,paramyxo,measles_virus,15.89,1.87E-06,Gardy et al. 2015
+ss_neg_RNA,rhabdo,vesicular_stomatitis_virus,11.2,3.70E-05,"Holland et al. 1989, Drake 1993, Furio et al. 2005, Combe et al. 2014"
+ss_pos_RNA,calici,human_norovirus,7.65,1.50E-04,Cuevas et al. 2016
+ss_pos_RNA,corona,murine_hepatitis_virus,31.4,3.50E-06,Eckerle et al. 2007
+ss_pos_RNA,flavi,hepatitis_C_virus,9.65,3.80E-05,"Cuevas et al. 2009, Ribeiro et al. 2012, Geller et al. 2016"
+ss_pos_RNA,levi,bacteriophage_QBc,4.22,1.40E-04,Bradwell et al. 2013
+ss_pos_RNA,picorna,human_rhinovirus,7.13,6.90E-05,"Wang et al. 1998, Heinz et al. 1989"
+ss_pos_RNA,picorna,poliovirus1,7.44,9.00E-05,"de la Torre et al. 1992, Drake and Holland 1999, de la Torre et al. 1990, Vignuzzi et al. 2006"
+ss_pos_RNA,poty,tobacco_etch_virus,9.49,1.20E-05,"Sanjuan et al. 2009, Tromas and Elena 2010"
+ss_pos_RNA,virga,tobacco_mosaic_virus,6.4,8.70E-06,Malpica et al. 2002
+ssDNA,ino,bacteriophage_m13,6.41,7.90E-07,Kunkel 1985
+ssDNA,micro,bacteriophage_phiX174,5.39,1.10E-06,"Raney et al. 2004, Cuevas et al. 2009"

@@ -1,0 +1,4 @@
+taxon,strain,genome_bp,mu_per_site,source,source_url,genome_source_url,note
+Haloferax volcanii,DS2,4012900,3.15e-10,Kucukyildirim et al. 2020,https://pmc.ncbi.nlm.nih.gov/articles/PMC7404244/,https://doi.org/10.1371/journal.pone.0009605,"Single-base substitutions; complete reference assembly (five replicons); 54 MA lines; published T approximately 0.0012"
+Halobacterium salinarum,NRC-1,2571010,3.99e-10,Kucukyildirim et al. 2023,https://doi.org/10.1093/g3journal/jkac303,https://pubmed.ncbi.nlm.nih.gov/11016950/,"Single-base substitutions; complete reference assembly; 67 MA lines; published T approximately 0.0010"
+Thermococcus eurythermalis,A501,2126164,7.157e-9,Gu et al. 2021,https://doi.org/10.1038/s41396-020-00888-5,https://pubmed.ncbi.nlm.nih.gov/25444877/,"Chromosome plus plasmid; authors' spontaneous rate after excluding mutations in 14 enriched genes; unfiltered rate 8.501e-9, retained as sensitivity"

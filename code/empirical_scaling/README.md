@@ -1,6 +1,6 @@
 # Comparative mutation-rate analysis
 
-This directory contains the numerical inputs and outputs underlying the empirical support section in `pnas/EmpiricalResults.tex`, Figure 2, and the supplementary methods and results in `pnas/SIempirical.tex`.
+This directory contains the numerical inputs and outputs underlying the empirical support section, Figure 2, and the supplementary methods and results of the manuscript.
 
 ## Data and provenance
 
@@ -23,7 +23,7 @@ cd pnas/Figures/empirical
 latexmk -pdf empirical_figure.tex
 ```
 
-The native PGFPlots source reads the CSVs in `pnas/Figures/empirical/data/`. Those plot-ready tables preserve the reported numerical fits, confidence intervals and observations. The archived regression output and analysis-ready data are provided separately to permit independent numerical verification. The original fitting, bootstrap, and preprocessing scripts were not available in the transferred archive; the figure build reproduces plots from the archived analysis outputs, not the full upstream fitting workflow.
+The native PGFPlots source reads the CSVs in `pnas/Figures/empirical/data/`. Those plot-ready tables preserve the reported numerical fits, confidence intervals and observations. The archived regression output and analysis-ready data are provided separately to permit independent numerical verification. The original fitting, bootstrap, preprocessing and longitudinal scripts have been recovered. See [reproduction/README.md](reproduction/README.md) for the complete analysis recipe and verification status; the standalone figure build uses the archived outputs directly.
 
 ## Source datasets
 
