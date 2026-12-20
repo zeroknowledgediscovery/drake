@@ -1,0 +1,5 @@
+variant_name,fitness_kernel,env_mode,weighted_sites,selection_stage,p_env_site,mismatch_cost,mean_terminal_T,min_terminal_T,max_terminal_T,mean_terminal_parent_mismatches,mean_terminal_parent_fitness,expected_env_flips,n_start_conditions
+baseline_exp,exp,per_site,False,both,0.01,0.5654,0.7459,0.6639,0.8328,6.5971,0.0467,0.8,4
+baseline_exp,exp,per_site,False,both,0.015,0.8447,1.0604,0.961,1.2047,7.1179,0.0184,1.2,4
+baseline_exp,exp,per_site,False,both,0.02,1.1231,1.4542,1.2524,1.6953,8.163,0.0103,1.6,4
+

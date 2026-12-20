@@ -1,0 +1,9 @@
+taxon,genome_bp,mu_median,mu_year,T_genome
+HIV-1,9750,6.3e-05,nan,0.61425
+avian_hepatitis_B_virus,3030,2e-05,nan,0.0606
+bovine_leukemia_virus,8420,1.7e-05,nan,0.14314
+foamy_virus,13200,2.1e-05,nan,0.2772
+human_Tcell_leukemia_virus,8500,1.6e-05,nan,0.136
+murine_leukemia_virus,8330,3e-05,nan,0.2499
+rous_sarcoma_virus,9400,0.00014,nan,1.316
+spleen_necrosis_virus,7800,3.7e-05,nan,0.2886

@@ -1,0 +1,8 @@
+taxon,genome_bp,mu_median,mu_year,T_genome
+bacteriophage_T2,169000,9.8e-08,nan,0.016562
+bacteriophage_lambda,48500,5.4e-07,nan,0.02619
+bacteriophage_m13,6410,7.9e-07,nan,0.0050639
+bacteriophage_phiX174,5390,1.1e-06,nan,0.005929
+herpes_simplex_virus,152260,5.9e-08,nan,0.00898334
+human_CMV,235000,2e-07,nan,0.047
+human_adenovirus_5,35900,1.31e-07,nan,0.0047029

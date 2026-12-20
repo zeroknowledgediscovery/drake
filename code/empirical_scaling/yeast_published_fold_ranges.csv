@@ -1,0 +1,5 @@
+mutation_type,per_generation_fold,per_year_fold,log_range_reduction_pct
+SNV,3.6,2.6,25.405090324336
+Small indel,8.4,5.0,24.376753338901302
+Segmental duplication/deletion,36.2,25.7,9.544789193722192
+Chromosome gain/loss,35.6,25.3,9.560699796375305

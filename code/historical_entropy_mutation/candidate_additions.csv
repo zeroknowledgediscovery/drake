@@ -1,0 +1,4 @@
+"taxon","domain","mu_per_site_per_generation","reported_T_substitutions_per_genome_generation","method","source","status"
+"Haloferax volcanii","Archaea","3.15e-10","0.0012","MA-WGS","https://pubmed.ncbi.nlm.nih.gov/32513815/","eligible; match callable or reference genome length before plotting"
+"Halobacterium salinarum","Archaea","3.99e-10","0.001","MA-WGS","https://pubmed.ncbi.nlm.nih.gov/36519377/","eligible; match callable or reference genome length before plotting"
+"Buchnera aphidicola","Bacteria","4e-9","","comparative estimate, lower bound","https://pubmed.ncbi.nlm.nih.gov/19150844/","sensitivity analysis only; match strain genome length"

@@ -1,0 +1,13 @@
+taxon,genome_bp,mu_median,mu_year,T_genome
+bacteriophage_QBc,4220,0.00014,nan,0.5908
+bacteriophage_phi6,13400,1.6e-06,nan,0.02144
+hepatitis_C_virus,9650,3.8e-05,nan,0.3667
+human_norovirus,7650,0.00015,nan,1.1475
+human_rhinovirus,7130,6.9e-05,nan,0.49197
+influenza_A_virus,13600,2.5e-05,nan,0.34
+measles_virus,15890,1.87e-06,nan,0.0297143
+murine_hepatitis_virus,31400,3.5e-06,nan,0.1099
+poliovirus1,7440,9e-05,nan,0.6696
+tobacco_etch_virus,9490,1.2e-05,nan,0.11388
+tobacco_mosaic_virus,6400,8.7e-06,nan,0.05568
+vesicular_stomatitis_virus,11200,3.7e-05,nan,0.4144

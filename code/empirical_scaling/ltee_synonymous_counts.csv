@@ -1,0 +1,121 @@
+population,group,generation,clone_source_order,synonymous_count
+Ara+1,Nonmutator,10000,1,1
+Ara+1,Nonmutator,10000,2,1
+Ara+1,Nonmutator,20000,1,1
+Ara+1,Nonmutator,20000,2,2
+Ara+1,Nonmutator,30000,1,4
+Ara+1,Nonmutator,30000,2,3
+Ara+1,Nonmutator,40000,1,5
+Ara+1,Nonmutator,40000,2,6
+Ara+1,Nonmutator,50000,1,7
+Ara+1,Nonmutator,50000,2,8
+Ara+2,Nonmutator,10000,1,0
+Ara+2,Nonmutator,10000,2,0
+Ara+2,Nonmutator,20000,1,0
+Ara+2,Nonmutator,20000,2,0
+Ara+2,Nonmutator,30000,1,0
+Ara+2,Nonmutator,30000,2,2
+Ara+2,Nonmutator,40000,1,1
+Ara+2,Nonmutator,40000,2,0
+Ara+2,Nonmutator,50000,1,0
+Ara+2,Nonmutator,50000,2,0
+Ara+3,Early hypermutator,10000,1,77
+Ara+3,Early hypermutator,10000,2,89
+Ara+3,Early hypermutator,20000,1,220
+Ara+3,Early hypermutator,20000,2,215
+Ara+3,Early hypermutator,30000,1,292
+Ara+3,Early hypermutator,30000,2,289
+Ara+3,Early hypermutator,40000,1,389
+Ara+3,Early hypermutator,40000,2,389
+Ara+3,Early hypermutator,50000,1,450
+Ara+3,Early hypermutator,50000,2,407
+Ara+4,Nonmutator,10000,1,0
+Ara+4,Nonmutator,10000,2,0
+Ara+4,Nonmutator,20000,1,1
+Ara+4,Nonmutator,20000,2,1
+Ara+4,Nonmutator,30000,1,1
+Ara+4,Nonmutator,30000,2,2
+Ara+4,Nonmutator,40000,1,3
+Ara+4,Nonmutator,40000,2,2
+Ara+4,Nonmutator,50000,1,2
+Ara+4,Nonmutator,50000,2,2
+Ara+5,Nonmutator,10000,1,0
+Ara+5,Nonmutator,10000,2,0
+Ara+5,Nonmutator,20000,1,3
+Ara+5,Nonmutator,20000,2,3
+Ara+5,Nonmutator,30000,1,2
+Ara+5,Nonmutator,30000,2,2
+Ara+5,Nonmutator,40000,1,4
+Ara+5,Nonmutator,40000,2,4
+Ara+5,Nonmutator,50000,1,5
+Ara+5,Nonmutator,50000,2,4
+Ara+6,Early hypermutator,10000,1,62
+Ara+6,Early hypermutator,10000,2,79
+Ara+6,Early hypermutator,20000,1,140
+Ara+6,Early hypermutator,20000,2,163
+Ara+6,Early hypermutator,30000,1,214
+Ara+6,Early hypermutator,30000,2,211
+Ara+6,Early hypermutator,40000,1,267
+Ara+6,Early hypermutator,40000,2,227
+Ara+6,Early hypermutator,50000,1,293
+Ara+6,Early hypermutator,50000,2,286
+Ara-1,Late hypermutator,10000,1,1
+Ara-1,Late hypermutator,10000,2,1
+Ara-1,Late hypermutator,20000,1,0
+Ara-1,Late hypermutator,20000,2,0
+Ara-1,Late hypermutator,30000,1,46
+Ara-1,Late hypermutator,30000,2,57
+Ara-1,Late hypermutator,40000,1,82
+Ara-1,Late hypermutator,40000,2,112
+Ara-1,Late hypermutator,50000,1,153
+Ara-1,Late hypermutator,50000,2,162
+Ara-2,Early hypermutator,10000,1,87
+Ara-2,Early hypermutator,10000,2,95
+Ara-2,Early hypermutator,20000,1,164
+Ara-2,Early hypermutator,20000,2,161
+Ara-2,Early hypermutator,30000,1,232
+Ara-2,Early hypermutator,30000,2,162
+Ara-2,Early hypermutator,40000,1,271
+Ara-2,Early hypermutator,40000,2,291
+Ara-2,Early hypermutator,50000,1,262
+Ara-2,Early hypermutator,50000,2,291
+Ara-3,Late hypermutator,10000,1,0
+Ara-3,Late hypermutator,10000,2,0
+Ara-3,Late hypermutator,20000,1,1
+Ara-3,Late hypermutator,20000,2,1
+Ara-3,Late hypermutator,30000,1,2
+Ara-3,Late hypermutator,30000,2,4
+Ara-3,Late hypermutator,40000,1,86
+Ara-3,Late hypermutator,40000,2,6
+Ara-3,Late hypermutator,50000,1,178
+Ara-3,Late hypermutator,50000,2,194
+Ara-4,Early hypermutator,10000,1,68
+Ara-4,Early hypermutator,10000,2,79
+Ara-4,Early hypermutator,20000,1,182
+Ara-4,Early hypermutator,20000,2,170
+Ara-4,Early hypermutator,30000,1,252
+Ara-4,Early hypermutator,30000,2,237
+Ara-4,Early hypermutator,40000,1,298
+Ara-4,Early hypermutator,40000,2,303
+Ara-4,Early hypermutator,50000,1,349
+Ara-4,Early hypermutator,50000,2,346
+Ara-5,Nonmutator,10000,1,3
+Ara-5,Nonmutator,10000,2,2
+Ara-5,Nonmutator,20000,1,2
+Ara-5,Nonmutator,20000,2,2
+Ara-5,Nonmutator,30000,1,3
+Ara-5,Nonmutator,30000,2,2
+Ara-5,Nonmutator,40000,1,3
+Ara-5,Nonmutator,40000,2,4
+Ara-5,Nonmutator,50000,1,3
+Ara-5,Nonmutator,50000,2,4
+Ara-6,Nonmutator,10000,1,1
+Ara-6,Nonmutator,10000,2,1
+Ara-6,Nonmutator,20000,1,2
+Ara-6,Nonmutator,20000,2,1
+Ara-6,Nonmutator,30000,1,2
+Ara-6,Nonmutator,30000,2,3
+Ara-6,Nonmutator,40000,1,2
+Ara-6,Nonmutator,40000,2,4
+Ara-6,Nonmutator,50000,1,3
+Ara-6,Nonmutator,50000,2,4

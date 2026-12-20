@@ -1,0 +1,216 @@
+\ifdefined\EmpiricalDataDir\else\def\EmpiricalDataDir{Figures/empirical/data}\fi%
+\begingroup%
+
+\begin{tikzpicture}[font=\bfseries\sffamily\fontsize{10}{11}\selectfont]
+
+
+
+% Native PGFPlots figure; observations, fits and intervals from CSV.
+% Typography and panel lettering follow figcompress_singlecol.tex.
+\definecolor{ERNA}{HTML}{6688DD}%
+\definecolor{EDNA}{HTML}{E67900}%
+\definecolor{ERetro}{HTML}{77EE77}%
+\definecolor{EBact}{HTML}{AA8888}%
+\definecolor{EArch}{HTML}{000000}%
+\definecolor{EUni}{HTML}{A0B8D9}%
+\definecolor{EMulti}{HTML}{A070F0}%
+\pgfplotsset{% 
+ empaxis/.style={scale only axis,width=6cm,height=4.125cm,%
+  axis lines*=left,axis line style={black!80,line width=.65pt},%
+  tick align=outside,major tick length=2.5pt,minor tick length=1.3pt,%
+  tick style={black!80,line width=.45pt},%
+  tick label style={font=\sffamily\fontsize{9.5}{11}\selectfont},%
+  label style={font=\sffamily\fontsize{9}{9}\selectfont},%
+  grid=major,major grid style={dashed,black!16,line width=.3pt},%
+  legend cell align=left,legend style={font=\sffamily\fontsize{9}{9}\selectfont,%
+   draw=none,fill=white,fill opacity=.9,text opacity=1,inner sep=2pt},%
+  unbounded coords=discard,filter discard warning=false,table/col sep=comma},%
+ empobs/.style={only marks,mark=*,mark size=1.95pt,mark options={draw=none,fill opacity=.8}},%
+ empfit/.style={no marks,line width=1pt,forget plot},%
+ empunit/.style={black!80,densely dashed,line width=.85pt,no marks},%
+ empdrake/.style={red!80,dashed,line width=.95pt,no marks},%
+ empforest/.style={only marks,mark=*,mark size=2.35pt,forget plot,%
+  error bars/.cd,x dir=both,x explicit,error bar style={line width=1.5pt},error mark options={rotate=90,mark size=2pt}},%
+}%
+\pgfplotstableset{col sep=comma}%
+% Read each slope and confidence interval once, with distinct value macros.
+\pgfplotstablegetelem{0}{beta}\of{\EmpiricalDataDir/slope_0.csv}%
+\edef\EmpValueA{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{low}\of{\EmpiricalDataDir/slope_0.csv}%
+\edef\EmpLowA{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{high}\of{\EmpiricalDataDir/slope_0.csv}%
+\edef\EmpHighA{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{beta}\of{\EmpiricalDataDir/slope_1.csv}%
+\edef\EmpValueB{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{low}\of{\EmpiricalDataDir/slope_1.csv}%
+\edef\EmpLowB{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{high}\of{\EmpiricalDataDir/slope_1.csv}%
+\edef\EmpHighB{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{beta}\of{\EmpiricalDataDir/slope_2.csv}%
+\edef\EmpValueC{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{low}\of{\EmpiricalDataDir/slope_2.csv}%
+\edef\EmpLowC{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{high}\of{\EmpiricalDataDir/slope_2.csv}%
+ \edef\EmpHighC{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{beta}\of{\EmpiricalDataDir/slope_3.csv}%
+\edef\EmpValueD{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{low}\of{\EmpiricalDataDir/slope_3.csv}%
+\edef\EmpLowD{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{high}\of{\EmpiricalDataDir/slope_3.csv}%
+\edef\EmpHighD{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{beta}\of{\EmpiricalDataDir/slope_4.csv}%
+\edef\EmpValueE{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{low}\of{\EmpiricalDataDir/slope_4.csv}%
+\edef\EmpLowE{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{high}\of{\EmpiricalDataDir/slope_4.csv}%
+\edef\EmpHighE{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{beta}\of{\EmpiricalDataDir/slope_5.csv}%
+\edef\EmpValueF{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{low}\of{\EmpiricalDataDir/slope_5.csv}%
+\edef\EmpLowF{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{high}\of{\EmpiricalDataDir/slope_5.csv}%
+\edef\EmpHighF{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{beta}\of{\EmpiricalDataDir/slope_6.csv}%
+\edef\EmpValueG{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{low}\of{\EmpiricalDataDir/slope_6.csv}%
+\edef\EmpLowG{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{high}\of{\EmpiricalDataDir/slope_6.csv}%
+\edef\EmpHighG{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{beta}\of{\EmpiricalDataDir/slope_7.csv}%
+\edef\EmpValueH{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{low}\of{\EmpiricalDataDir/slope_7.csv}%
+\edef\EmpLowH{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{high}\of{\EmpiricalDataDir/slope_7.csv}%
+\edef\EmpHighH{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{beta}\of{\EmpiricalDataDir/slope_8.csv}%
+\edef\EmpValueI{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{low}\of{\EmpiricalDataDir/slope_8.csv}%
+\edef\EmpLowI{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{high}\of{\EmpiricalDataDir/slope_8.csv}%
+\edef\EmpHighI{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{beta}\of{\EmpiricalDataDir/slope_9.csv}%
+\edef\EmpValueJ{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{low}\of{\EmpiricalDataDir/slope_9.csv}%
+\edef\EmpLowJ{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{high}\of{\EmpiricalDataDir/slope_9.csv}%
+\edef\EmpHighJ{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{beta}\of{\EmpiricalDataDir/slope_10.csv}%
+\edef\EmpValueK{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{low}\of{\EmpiricalDataDir/slope_10.csv}%
+\edef\EmpLowK{\pgfplotsretval}%
+\pgfplotstablegetelem{0}{high}\of{\EmpiricalDataDir/slope_10.csv}%
+\edef\EmpHighK{\pgfplotsretval}%
+
+
+% Legend entries are derived directly from the plots in panel A.
+\begin{loglogaxis}[empaxis,name=A,at={(1.55cm,6.4cm)},anchor=south west,
+ xlabel={Genome length (bp)},ylabel={Mutation rate per site},
+ legend columns=3,
+ legend style={at={(-.24,1.5)},anchor=north west,
+   draw=none,fill=none,inner sep=0pt,
+   /tikz/every even column/.append style={column sep=5pt},row sep=1pt},
+ xmin=2200,xmax=5e9,ymin=3e-13,ymax=1e-3,
+ xtick={1e4,1e5,1e6,1e7,1e8,1e9},ytick={1e-12,1e-10,1e-8,1e-6,1e-4}]
+ 
+ \addplot[empobs,ERNA] table[x=genome_bp,y=mu_median]{\EmpiricalDataDir/rna.csv};
+ \addlegendentry{RNA viruses}
+ \addplot[empfit,ERNA] table[x=x_rna,y=y_rna]{\EmpiricalDataDir/fits.csv};
+ \addplot[empobs,EDNA] table[x=genome_bp,y=mu_median]{\EmpiricalDataDir/dna.csv};
+ \addlegendentry{DNA viruses}
+ \addplot[empfit,EDNA] table[x=x_dna,y=y_dna]{\EmpiricalDataDir/fits.csv};
+
+ \addplot[empobs,EMulti] table[x=genome_bp,y=mu_median]{\EmpiricalDataDir/multi.csv};
+ \addlegendentry{Multicel. eukaryotes}
+ \addplot[empfit,EMulti] table[x=x_multi,y=y_multi]{\EmpiricalDataDir/fits.csv};
+
+
+\addplot[empobs,ERetro] table[x=genome_bp,y=mu_median]{\EmpiricalDataDir/retro.csv};
+ \addlegendentry{Retroviruses}
+ \addplot[empfit,ERetro] table[x=x_retro,y=y_retro]{\EmpiricalDataDir/fits.csv};
+ \addplot[empobs,EBact] table[x=genome_bp,y=mu_median]{\EmpiricalDataDir/bact.csv};
+ \addlegendentry{Bacteria}
+ \addplot[empfit,EBact] table[x=x_bact,y=y_bact]{\EmpiricalDataDir/fits.csv};
+
+
+ \addplot[empobs,EUni] table[x=genome_bp,y=mu_median]{\EmpiricalDataDir/uni.csv};
+ \addlegendentry{Unicel. eukaryotes}
+ \addplot[empfit,EUni] table[x=x_uni,y=y_uni]{\EmpiricalDataDir/fits.csv};
+
+
+
+\addplot[empobs,EArch,mark=triangle*,mark size=2.5pt] table[x=genome_bp,y=mu_median]{\EmpiricalDataDir/arch.csv};
+ \addlegendentry{Archaea}
+ 
+ \addplot[empunit,forget plot,domain=2200:5e9,samples=2]{1/x};
+ \addplot[empdrake,forget plot,domain=2200:5e9,samples=2]{0.0033/x};
+ \node[anchor=south west,inner sep=1pt,yshift=2pt,text=black!80,
+       font=\sffamily\fontsize{9}{10.5}\selectfont]
+       at (axis cs:2e5,5e-6) {$T=1$};
+ \node[anchor=south west,inner sep=1pt,yshift=2pt,text=red!80!black,
+       font=\sffamily\fontsize{9}{10.5}\selectfont]
+       at (axis cs:.9e4,1e-9) {$T=0.0033$};
+\end{loglogaxis}
+\begin{loglogaxis}[empaxis,name=B,at={(1.50cm,0cm)},anchor=south west,
+ xlabel={Genome length (bp)},ylabel={Mutation rate per site per year},
+ legend style={at={(.98,1.1)},anchor=north east},
+ xmin=8e6,xmax=5e9,ymin=1.5e-10,ymax=2.5e-6,
+ xtick={1e7,1e8,1e9},ytick={1e-9,1e-8,1e-7,1e-6}]
+ \addplot[empobs,forget plot,EUni] table[x=genome_bp,y=mu_year]{\EmpiricalDataDir/uni.csv};
+ \addplot[empobs,forget plot,EMulti] table[x=genome_bp,y=mu_year]{\EmpiricalDataDir/multi.csv};
+ \addplot[black,line width=1.1pt,no marks] table[x=x_annual_ols,y=y_annual_ols]{\EmpiricalDataDir/fits.csv};\addlegendentry{OLS: $\beta=-1.08$}
+ \addplot[empunit,line width=1.1pt] table[x=x_annual_pgls,y=y_annual_pgls]{\EmpiricalDataDir/fits.csv};\addlegendentry{PGLS: $\beta=-1.10$}
+\end{loglogaxis}
+\node[anchor=west,inner sep=0pt] at (0,10.85) {{\Large a}\quad Mutation rates (169 taxa)};
+\node[anchor=west,inner sep=0pt] at (0,4.9) {{\Large b}\quad Annual eukaryotic rates (104 taxa)};
+% Tall right-hand forest plot. Preserve every estimate, interval and taxon count.
+\begin{axis}[empaxis,name=C,at={(11.5cm,-.0in)},anchor=south west,
+ xlabel={Scaling exponent $\beta$},width=2.4in,height=4.5in,
+ xmin=-4.05,xmax=2.4,ymin=-.85,ymax=11.65,y dir=reverse,
+ xtick={-4,-3,-2,-1,0,1,2},ytick={0,1,2,3,4,5,6,8,9,10,11},
+ yticklabels={{RNA viruses (12)},{DNA viruses (7)},{\shortstack[r]{Reverse-transcribing\\viruses (8)}},{Bacteria (29)},{\shortstack[r]{Unicellular\\eukaryotes (16)}},{\shortstack[r]{Multicellular\\eukaryotes (94)}},{Prokaryotes (32)},{All eukaryotes (104)},{All eukaryotes (91)$^{\dagger}$},{\shortstack[r]{Multicellular\\eukaryotes (93)}},{\shortstack[r]{Multicellular\\eukaryotes (80)$^{\dagger}$}}},
+ yticklabel style={font=\sffamily\fontsize{9}{10.5}\selectfont,inner sep=2pt},
+ ytick style={draw=none},grid=major,ymajorgrids=false,clip=false]
+ \addplot[empunit,forget plot] coordinates {(-1,-.85)(-1,11.65)};
+ \addplot[black!25,thin,no marks,forget plot] coordinates {(-4.05,6.5)(2.4,6.5)};
+ \node[anchor=south east,inner sep=0pt,font=\bfseries\sffamily\fontsize{9}{10.5}\selectfont] at ([xshift=-5pt]axis cs:-4.05,-.55) {Reported units};
+ \node[anchor=east,inner sep=0pt,font=\bfseries\sffamily\fontsize{9}{10.5}\selectfont] at ([xshift=-5pt]axis cs:-4.05,7) {Annual rates};
+ \node[anchor=south west,inner sep=0pt,font=\bfseries\sffamily\fontsize{9}{10.5}\selectfont] at (axis cs:2.60,-.55) {\shortstack[l]{Estimate $\beta$\\{}[95\% CI]}};
+ \def\AXP{2.3}
+
+ \addplot[ERNA,empforest] table[x=beta,y expr={0},x error minus=minus,x error plus=plus]{\EmpiricalDataDir/slope_0.csv};
+ \node[anchor=west,inner sep=0pt,font=\sffamily\fontsize{9}{10}\selectfont,text=black,yshift=0pt] at (axis cs:\AXP,0){$\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpValueA}$ $[\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpLowA},\ \pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpHighA}]$};
+
+
+ \addplot[EDNA,empforest] table[x=beta,y expr={1},x error minus=minus,x error plus=plus]{\EmpiricalDataDir/slope_1.csv};
+ \node[anchor=west,inner sep=0pt,font=\bf\sffamily\fontsize{9}{10}\selectfont,text=black,yshift=0pt] at (axis cs:\AXP,1){$\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpValueB}$ $[\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpLowB},\ \pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpHighB}]$};
+ \addplot[ERetro,empforest] table[x=beta,y expr={2},x error minus=minus,x error plus=plus]{\EmpiricalDataDir/slope_2.csv};
+ \node[anchor=west,inner sep=0pt,font=\bf\sffamily\fontsize{9}{10}\selectfont,text=black,yshift=0pt] at (axis cs:\AXP,2){$\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpValueC}$ $[\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpLowC},\ \pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpHighC}]$};
+ \addplot[EBact,empforest] table[x=beta,y expr={3},x error minus=minus,x error plus=plus]{\EmpiricalDataDir/slope_3.csv};
+ \node[anchor=west,inner sep=0pt,font=\bf\sffamily\fontsize{9}{10}\selectfont,text=black,yshift=0pt] at (axis cs:\AXP,3){$\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpValueD}$ $[\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpLowD},\ \pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpHighD}]$};
+ \addplot[EUni,empforest] table[x=beta,y expr={4},x error minus=minus,x error plus=plus]{\EmpiricalDataDir/slope_4.csv};
+ \node[anchor=west,inner sep=0pt,font=\bf\sffamily\fontsize{9}{10}\selectfont,text=black,yshift=0pt] at (axis cs:\AXP,4){$\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpValueE}$ $[\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpLowE},\ \pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpHighE}]$};
+ \addplot[EMulti,empforest] table[x=beta,y expr={5},x error minus=minus,x error plus=plus]{\EmpiricalDataDir/slope_5.csv};
+ \node[anchor=west,inner sep=0pt,font=\bf\sffamily\fontsize{9}{10}\selectfont,text=black,yshift=0pt] at (axis cs:\AXP,5){$\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpValueF}$ $[\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpLowF},\ \pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpHighF}]$};
+ 
+ \addplot[EArch,empforest] table[x=beta,y expr={6},x error minus=minus,x error plus=plus]{\EmpiricalDataDir/slope_6.csv};
+ \node[anchor=west,inner sep=0pt,font=\bf\sffamily\fontsize{9}{10}\selectfont,text=black,yshift=0pt] at (axis cs:\AXP,6){$\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpValueG}$ $[\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpLowG},\ \pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpHighG}]$};
+ \addplot[black,empforest] table[x=beta,y expr={8},x error minus=minus,x error plus=plus]{\EmpiricalDataDir/slope_7.csv};
+ \node[anchor=west,inner sep=0pt,font=\bf\sffamily\fontsize{9}{10}\selectfont,text=black,yshift=0pt] at (axis cs:\AXP,8){$\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpValueH}$ $[\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpLowH},\ \pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpHighH}]$};
+ \addplot[black,empforest] table[x=beta,y expr={9},x error minus=minus,x error plus=plus]{\EmpiricalDataDir/slope_8.csv};
+ \node[anchor=west,inner sep=0pt,font=\bf\sffamily\fontsize{9}{10}\selectfont,text=black,yshift=0pt] at (axis cs:\AXP,9){$\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpValueI}$ $[\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpLowI},\ \pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpHighI}]$};
+ \addplot[EMulti,empforest] table[x=beta,y expr={10},x error minus=minus,x error plus=plus]{\EmpiricalDataDir/slope_9.csv};
+ \node[anchor=west,inner sep=0pt,font=\bf\sffamily\fontsize{9}{10}\selectfont,text=black,yshift=0pt] at (axis cs:\AXP,10){$\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpValueJ}$ $[\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpLowJ},\ \pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpHighJ}]$};
+ \addplot[EMulti,empforest] table[x=beta,y expr={11},x error minus=minus,x error plus=plus]{\EmpiricalDataDir/slope_10.csv};
+ \node[anchor=west,inner sep=0pt,font=\bf\sffamily\fontsize{9}{10}\selectfont,text=black,yshift=0pt] at (axis cs:\AXP,11){$\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpValueK}$ $[\pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpLowK},\ \pgfmathprintnumber[fixed,precision=2,fixed zerofill]{\EmpHighK}]$};
+\end{axis}
+\node[anchor=west,inner sep=0pt] at (9.25,12.35) {{\Large c}\quad Scaling exponents};
+\node[anchor=north west,inner sep=0pt,font=\itshape\sffamily\fontsize{7}{7}\selectfont] at (7.5,-.9) {$^{\dagger}$ PGLS; all other estimates OLS.};
+% Modest outer margin, including the footer and numeric column.
+\pgfresetboundingbox
+\path[use as bounding box] (-.120,-1.35) rectangle (21,12.7);
+\end{tikzpicture}%
+\endgroup%
+
+
+
+
